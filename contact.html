@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Field Medic — Contact Us</title>
+    <meta name="description" content="Contact Field Medic for tactical medical gear inquiries, training programs, and professional consultation services for law enforcement and first responders.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                    <circle cx="12" cy="12" r="2"/>
+                </svg>
+                <a href="index.html" class="brand-name">Field Medic</a>
+            </div>
+            
+            <nav class="nav" role="navigation" aria-label="Main Navigation">
+                <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="gear.html" class="nav-link">Gear</a></li>
+                    <li><a href="guides.html" class="nav-link">Guides</a></li>
+                    <li><a href="training.html" class="nav-link">Training</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="page-header">
+                <h1>Contact Field Medic</h1>
+                <p>Connect with our team for tactical medical gear consultation and professional training programs.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-section">
+                        <h2>Get in Touch</h2>
+                        <p>Field Medic specializes in providing high-performance tactical medical and survival equipment for law enforcement, first responders, and outdoor survival enthusiasts. Our team combines field experience with technical expertise to deliver solutions that perform when lives depend on them.</p>
+                    </div>
+                    
+                    <div class="info-section">
+                        <h3>Contact Information</h3>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                                <div class="contact-text">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:contact@fieldmedic.com" class="contact-value">contact@fieldmedic.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-section">
+                        <h3>Operating Hours</h3>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span class="days">Monday – Friday</span>
+                                <span class="time">09:00 – 18:00</span>
+                            </div>
+                            <div class="hours-item">
+                                <span class="days">Emergency Support</span>
+                                <span class="time">24/7 for active operations</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-section">
+                        <h3>Professional Networks</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <span>LinkedIn Professional Network</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-section">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <h2>Send Us a Message</h2>
+                        
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name *</label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                class="form-input" 
+                                required
+                                aria-describedby="name-error"
+                            >
+                            <span class="error-message" id="name-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                class="form-input" 
+                                required
+                                aria-describedby="email-error"
+                            >
+                            <span class="error-message" id="email-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="organization" class="form-label">Organization/Agency</label>
+                            <input 
+                                type="text" 
+                                id="organization" 
+                                name="organization" 
+                                class="form-input"
+                            >
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subject</label>
+                            <select id="subject" name="subject" class="form-select">
+                                <option value="">Select a topic</option>
+                                <option value="gear-inquiry">Gear Inquiry</option>
+                                <option value="training">Training Programs</option>
+                                <option value="consultation">Technical Consultation</option>
+                                <option value="support">Product Support</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message *</label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                class="form-textarea" 
+                                rows="6" 
+                                required
+                                aria-describedby="message-error"
+                                placeholder="Please provide details about your inquiry, operational requirements, or specific questions about our equipment and training programs."
+                            ></textarea>
+                            <span class="error-message" id="message-error"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                    
+                    <div class="mailing-list">
+                        <h3>Stay Updated</h3>
+                        <p>Subscribe to receive updates on new equipment, training opportunities, and tactical medical procedures.</p>
+                        
+                        <form class="newsletter-form" id="newsletterForm">
+                            <div class="form-group">
+                                <label for="newsletter-email" class="form-label">Email for Updates</label>
+                                <div class="newsletter-input-group">
+                                    <input 
+                                        type="email" 
+                                        id="newsletter-email" 
+                                        name="newsletter-email" 
+                                        class="form-input" 
+                                        placeholder="Enter your email"
+                                        required
+                                    >
+                                    <button type="submit" class="btn btn-secondary">Subscribe</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                            <circle cx="12" cy="12" r="2"/>
+                        </svg>
+                        <span class="brand-name">Field Medic</span>
+                    </div>
+                    <p>High-performance tactical medical and survival gear for professionals.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="gear.html">Gear Catalog</a></li>
+                        <li><a href="guides.html">Survival Guides</a></li>
+                        <li><a href="training.html">Training</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: <a href="mailto:contact@fieldmedic.com">contact@fieldmedic.com</a></p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Field Medic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Toast notification for form submissions -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20,6 9,17 4,12"/>
+            </svg>
+            <span class="toast-message">Message sent successfully!</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

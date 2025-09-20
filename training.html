@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Field Medic — Tactical Training Scenarios</title>
+    <meta name="description" content="Field training scenarios and tactical drills for law enforcement, first responders, and outdoor operators including urban casualty care and wilderness extraction.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                    <circle cx="12" cy="12" r="2"/>
+                </svg>
+                <a href="index.html" class="brand-name">Field Medic</a>
+            </div>
+            
+            <nav class="nav" role="navigation" aria-label="Main Navigation">
+                <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="gear.html" class="nav-link">Gear</a></li>
+                    <li><a href="guides.html" class="nav-link">Guides</a></li>
+                    <li><a href="training.html" class="nav-link active">Training</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="page-header">
+                <h1>Field Training Scenarios</h1>
+                <p>Realistic training drills designed for law enforcement, first responders, and solo outdoor operators.</p>
+            </div>
+
+            <div class="training-grid">
+                <div class="scenario-card">
+                    <div class="scenario-header">
+                        <h2>Urban Downed Casualty</h2>
+                        <span class="difficulty-badge">Intermediate</span>
+                    </div>
+                    
+                    <div class="scenario-content">
+                        <p class="scenario-summary">
+                            Single-officer response to an unconscious subject in an urban environment with potential hostile threats nearby.
+                        </p>
+                        
+                        <h3>Training Objectives</h3>
+                        <ul class="objectives-list">
+                            <li>Rapid scene assessment for ongoing threats</li>
+                            <li>Primary medical survey under stress</li>
+                            <li>Communications with dispatch and EMS</li>
+                            <li>Casualty care while maintaining situational awareness</li>
+                            <li>Transition to advanced life support arrival</li>
+                        </ul>
+                        
+                        <h3>Scenario Checklist</h3>
+                        <div class="checklist">
+                            <label><input type="checkbox"> Establish perimeter security</label>
+                            <label><input type="checkbox"> Check for responsiveness and breathing</label>
+                            <label><input type="checkbox"> Control any visible bleeding</label>
+                            <label><input type="checkbox"> Call for EMS backup</label>
+                            <label><input type="checkbox"> Monitor vitals and airway</label>
+                            <label><input type="checkbox"> Prepare for casualty handoff</label>
+                            <label><input type="checkbox"> Document incident details</label>
+                        </div>
+                        
+                        <button class="download-btn" onclick="downloadChecklist('urban-casualty')">
+                            Download Checklist
+                        </button>
+                    </div>
+                </div>
+
+                <div class="scenario-card">
+                    <div class="scenario-header">
+                        <h2>Rural Extraction</h2>
+                        <span class="difficulty-badge advanced">Advanced</span>
+                    </div>
+                    
+                    <div class="scenario-content">
+                        <p class="scenario-summary">
+                            Multi-casualty incident in remote terrain requiring improvised extraction and prolonged care until helicopter evacuation.
+                        </p>
+                        
+                        <h3>Training Objectives</h3>
+                        <ul class="objectives-list">
+                            <li>Triage multiple casualties efficiently</li>
+                            <li>Improvised stretcher construction</li>
+                            <li>Team coordination for casualty movement</li>
+                            <li>Landing zone establishment and marking</li>
+                            <li>Radio communications with aircraft</li>
+                        </ul>
+                        
+                        <h3>Scenario Checklist</h3>
+                        <div class="checklist">
+                            <label><input type="checkbox"> Conduct rapid triage assessment</label>
+                            <label><input type="checkbox"> Prioritize treatment by severity</label>
+                            <label><input type="checkbox"> Construct improvised transport devices</label>
+                            <label><input type="checkbox"> Establish secure landing zone</label>
+                            <label><input type="checkbox"> Mark LZ with visual signals</label>
+                            <label><input type="checkbox"> Coordinate with flight crew</label>
+                            <label><input type="checkbox"> Complete casualty handoff documentation</label>
+                        </div>
+                        
+                        <button class="download-btn" onclick="downloadChecklist('rural-extraction')">
+                            Download Checklist
+                        </button>
+                    </div>
+                </div>
+
+                <div class="scenario-card">
+                    <div class="scenario-header">
+                        <h2>Night Navigation & Casualty Care</h2>
+                        <span class="difficulty-badge">Intermediate</span>
+                    </div>
+                    
+                    <div class="scenario-content">
+                        <p class="scenario-summary">
+                            Low-visibility operations requiring navigation to casualty location and medical care using minimal light signature.
+                        </p>
+                        
+                        <h3>Training Objectives</h3>
+                        <ul class="objectives-list">
+                            <li>Land navigation using compass and pace count</li>
+                            <li>Light discipline and noise discipline</li>
+                            <li>Medical procedures with limited visibility</li>
+                            <li>Silent hand signal communications</li>
+                            <li>Extraction planning under concealment</li>
+                        </ul>
+                        
+                        <h3>Scenario Checklist</h3>
+                        <div class="checklist">
+                            <label><input type="checkbox"> Plot route to casualty grid coordinates</label>
+                            <label><input type="checkbox"> Navigate using dead reckoning</label>
+                            <label><input type="checkbox"> Locate casualty using minimal light</label>
+                            <label><input type="checkbox"> Conduct medical assessment by feel</label>
+                            <label><input type="checkbox"> Apply treatments with limited visibility</label>
+                            <label><input type="checkbox"> Plan concealed extraction route</label>
+                            <label><input type="checkbox"> Execute movement to extraction point</label>
+                        </div>
+                        
+                        <button class="download-btn" onclick="downloadChecklist('night-navigation')">
+                            Download Checklist
+                        </button>
+                    </div>
+                </div>
+
+                <div class="scenario-card">
+                    <div class="scenario-header">
+                        <h2>Mass-Casualty Stopgap</h2>
+                        <span class="difficulty-badge advanced">Advanced</span>
+                    </div>
+                    
+                    <div class="scenario-content">
+                        <p class="scenario-summary">
+                            Multiple casualties with limited medical resources requiring rapid triage, treatment prioritization, and resource management.
+                        </p>
+                        
+                        <h3>Training Objectives</h3>
+                        <ul class="objectives-list">
+                            <li>Rapid triage using START protocol</li>
+                            <li>Resource allocation and rationing</li>
+                            <li>Command and control establishment</li>
+                            <li>Documentation under pressure</li>
+                            <li>Psychological stress management</li>
+                        </ul>
+                        
+                        <h3>Scenario Checklist</h3>
+                        <div class="checklist">
+                            <label><input type="checkbox"> Establish incident command structure</label>
+                            <label><input type="checkbox"> Conduct primary triage on all casualties</label>
+                            <label><input type="checkbox"> Set up treatment areas by priority</label>
+                            <label><input type="checkbox"> Allocate medical supplies efficiently</label>
+                            <label><input type="checkbox"> Delegate tasks to available personnel</label>
+                            <label><input type="checkbox"> Maintain casualty tracking system</label>
+                            <label><input type="checkbox"> Prepare casualties for evacuation</label>
+                        </div>
+                        
+                        <button class="download-btn" onclick="downloadChecklist('mass-casualty')">
+                            Download Checklist
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <section class="training-tips">
+                <h2>Training Enhancement Tips</h2>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h3>Scenario Realism</h3>
+                        <ul>
+                            <li>Use moulage for realistic injuries</li>
+                            <li>Add time pressure and stress elements</li>
+                            <li>Incorporate environmental challenges</li>
+                            <li>Practice with actual gear and equipment</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <h3>Progressive Training</h3>
+                        <ul>
+                            <li>Start with individual skills proficiency</li>
+                            <li>Progress to team-based scenarios</li>
+                            <li>Add complexity gradually</li>
+                            <li>Focus on speed and accuracy</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <h3>After Action Review</h3>
+                        <ul>
+                            <li>Debrief all participants thoroughly</li>
+                            <li>Identify lessons learned</li>
+                            <li>Document areas for improvement</li>
+                            <li>Plan corrective training</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <h3>Safety Considerations</h3>
+                        <ul>
+                            <li>Establish clear safety protocols</li>
+                            <li>Designate safety officers</li>
+                            <li>Use proper protective equipment</li>
+                            <li>Maintain communication systems</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cta-section">
+                <div class="cta-content">
+                    <h2>Need Custom Training Development?</h2>
+                    <p>We can develop specific training scenarios tailored to your organization's operational requirements and environment.</p>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-primary">Contact Training Team</a>
+                        <a href="guides.html" class="btn btn-secondary">View Procedures</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                            <circle cx="12" cy="12" r="2"/>
+                        </svg>
+                        <span class="brand-name">Field Medic</span>
+                    </div>
+                    <p>High-performance tactical medical and survival gear for professionals.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="gear.html">Gear Catalog</a></li>
+                        <li><a href="guides.html">Survival Guides</a></li>
+                        <li><a href="training.html">Training</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: <a href="mailto:contact@fieldmedic.com">contact@fieldmedic.com</a></p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Field Medic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Field Medic — Tactical Medical & Survival Guides</title>
+    <meta name="description" content="Comprehensive tactical medical and survival guides covering first aid, evacuation priorities, wilderness survival, and compact field kits for professionals.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                    <circle cx="12" cy="12" r="2"/>
+                </svg>
+                <a href="index.html" class="brand-name">Field Medic</a>
+            </div>
+            
+            <nav class="nav" role="navigation" aria-label="Main Navigation">
+                <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="gear.html" class="nav-link">Gear</a></li>
+                    <li><a href="guides.html" class="nav-link active">Guides</a></li>
+                    <li><a href="training.html" class="nav-link">Training</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="page-header">
+                <h1>Tactical Medical & Survival Guides</h1>
+                <p>Essential procedures and protocols for professional first responders and survival applications.</p>
+                <div class="disclaimer">
+                    <p><strong>Disclaimer:</strong> The information provided here is for educational purposes only and is not a substitute for certified medical training. Always seek proper training from qualified instructors before applying these procedures in real situations.</p>
+                </div>
+            </div>
+
+            <div class="guides-grid">
+                <section class="guide-section">
+                    <div class="section-header">
+                        <h2>Tactical First Aid</h2>
+                        <p>Immediate life-saving procedures for trauma situations in high-risk environments</p>
+                    </div>
+                    
+                    <div class="guide-content">
+                        <h3>Primary Assessment (MARCH Protocol)</h3>
+                        <ol class="procedure-list">
+                            <li><strong>Massive Hemorrhage:</strong> Identify and control life-threatening bleeding immediately</li>
+                            <li><strong>Airway:</strong> Establish and maintain a clear airway</li>
+                            <li><strong>Respiration:</strong> Address breathing difficulties and chest injuries</li>
+                            <li><strong>Circulation:</strong> Treat shock and secondary bleeding</li>
+                            <li><strong>Hypothermia/Head Injuries:</strong> Prevent heat loss and assess neurological status</li>
+                        </ol>
+
+                        <div class="expandable-section">
+                            <button class="expand-toggle" aria-expanded="false" data-target="tactical-details">
+                                <span>Advanced Tactical Procedures</span>
+                                <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="m6 9 6 6 6-6"/>
+                                </svg>
+                            </button>
+                            <div class="expand-content" id="tactical-details">
+                                <h4>Tourniquet Application</h4>
+                                <ul>
+                                    <li>Place 2-3 inches above wound, never over joints</li>
+                                    <li>Tighten until bleeding stops plus one additional turn</li>
+                                    <li>Note time of application and communicate to medical personnel</li>
+                                    <li>Do not remove tourniquet unless directed by medical authority</li>
+                                </ul>
+
+                                <h4>Chest Seal Application</h4>
+                                <ul>
+                                    <li>Identify penetrating chest wounds (entry and exit)</li>
+                                    <li>Clean around wound if time permits</li>
+                                    <li>Apply vented chest seal over wound</li>
+                                    <li>Monitor for signs of tension pneumothorax</li>
+                                </ul>
+
+                                <h4>Combat Pill Pack Administration</h4>
+                                <ul>
+                                    <li>Acetaminophen 650mg for pain management</li>
+                                    <li>Monitor casualty consciousness and respiratory status</li>
+                                    <li>Document medication administration time</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="guide-section">
+                    <div class="section-header">
+                        <h2>Evacuation Priorities</h2>
+                        <p>Systematic approach to casualty prioritization and movement procedures</p>
+                    </div>
+                    
+                    <div class="guide-content">
+                        <h3>Triage Categories</h3>
+                        <div class="triage-grid">
+                            <div class="triage-card immediate">
+                                <h4>Immediate (Red)</h4>
+                                <ul>
+                                    <li>Airway obstruction</li>
+                                    <li>Uncontrolled hemorrhage</li>
+                                    <li>Tension pneumothorax</li>
+                                    <li>Unconscious with vital signs</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="triage-card delayed">
+                                <h4>Delayed (Yellow)</h4>
+                                <ul>
+                                    <li>Stable fractures</li>
+                                    <li>Controlled bleeding</li>
+                                    <li>Minor burns</li>
+                                    <li>Conscious casualties</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="triage-card minimal">
+                                <h4>Minimal (Green)</h4>
+                                <ul>
+                                    <li>Minor lacerations</li>
+                                    <li>Abrasions</li>
+                                    <li>Walking wounded</li>
+                                    <li>Psychological trauma only</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="triage-card expectant">
+                                <h4>Expectant (Black)</h4>
+                                <ul>
+                                    <li>No vital signs</li>
+                                    <li>Catastrophic injuries</li>
+                                    <li>Resources exhausted</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="expandable-section">
+                            <button class="expand-toggle" aria-expanded="false" data-target="evacuation-details">
+                                <span>Detailed Evacuation Procedures</span>
+                                <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="m6 9 6 6 6-6"/>
+                                </svg>
+                            </button>
+                            <div class="expand-content" id="evacuation-details">
+                                <h4>Casualty Movement Techniques</h4>
+                                <ol>
+                                    <li><strong>Manual Carry:</strong> For short distances, immediate danger situations</li>
+                                    <li><strong>Drag Systems:</strong> Tactical drag for covered movement</li>
+                                    <li><strong>Improvised Stretcher:</strong> Using available materials for longer transport</li>
+                                    <li><strong>Vehicle Evacuation:</strong> Securing casualties in transport vehicles</li>
+                                </ol>
+
+                                <h4>Communication Protocols</h4>
+                                <ul>
+                                    <li>9-line medical evacuation request format</li>
+                                    <li>GPS coordinates and landing zone requirements</li>
+                                    <li>Casualty status updates during transport</li>
+                                    <li>Hand-off procedures to receiving medical personnel</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="guide-section">
+                    <div class="section-header">
+                        <h2>Short-term Wilderness Survival</h2>
+                        <p>Essential survival skills for 72-hour emergency situations in outdoor environments</p>
+                    </div>
+                    
+                    <div class="guide-content">
+                        <h3>Survival Priority Order</h3>
+                        <ol class="procedure-list">
+                            <li><strong>Medical:</strong> Address immediate injuries and medical needs</li>
+                            <li><strong>Shelter:</strong> Protection from environmental hazards</li>
+                            <li><strong>Water:</strong> Location and purification of water sources</li>
+                            <li><strong>Fire:</strong> Heat, signaling, water purification, morale</li>
+                            <li><strong>Food:</strong> Sustenance for extended periods</li>
+                            <li><strong>Navigation:</strong> Self-rescue and signaling for rescue</li>
+                        </ol>
+
+                        <h3>Rule of Threes</h3>
+                        <div class="rules-grid">
+                            <div class="rule-card">
+                                <h4>3 Minutes</h4>
+                                <p>Without air (oxygen)</p>
+                            </div>
+                            <div class="rule-card">
+                                <h4>3 Hours</h4>
+                                <p>Without shelter (in harsh conditions)</p>
+                            </div>
+                            <div class="rule-card">
+                                <h4>3 Days</h4>
+                                <p>Without water</p>
+                            </div>
+                            <div class="rule-card">
+                                <h4>3 Weeks</h4>
+                                <p>Without food</p>
+                            </div>
+                        </div>
+
+                        <div class="expandable-section">
+                            <button class="expand-toggle" aria-expanded="false" data-target="survival-details">
+                                <span>Detailed Survival Techniques</span>
+                                <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="m6 9 6 6 6-6"/>
+                                </svg>
+                            </button>
+                            <div class="expand-content" id="survival-details">
+                                <h4>Shelter Construction</h4>
+                                <ul>
+                                    <li>Debris hut construction for insulation</li>
+                                    <li>Lean-to shelter for wind and rain protection</li>
+                                    <li>Emergency bivouac techniques</li>
+                                    <li>Site selection for safety and comfort</li>
+                                </ul>
+
+                                <h4>Water Procurement</h4>
+                                <ul>
+                                    <li>Natural water sources identification</li>
+                                    <li>Water collection methods (dew, rain, etc.)</li>
+                                    <li>Purification using boiling, filtration, and tablets</li>
+                                    <li>Signs of water contamination</li>
+                                </ul>
+
+                                <h4>Fire Making</h4>
+                                <ul>
+                                    <li>Fire triangle: fuel, heat, oxygen</li>
+                                    <li>Tinder, kindling, and fuel wood selection</li>
+                                    <li>Friction fire methods (bow drill, hand drill)</li>
+                                    <li>Fire safety and extinguishing procedures</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="guide-section">
+                    <div class="section-header">
+                        <h2>Compact Field Kits</h2>
+                        <p>Optimized equipment selection and organization for maximum efficiency</p>
+                    </div>
+                    
+                    <div class="guide-content">
+                        <h3>Personal IFAK Contents</h3>
+                        <div class="kit-checklist">
+                            <h4>Bleeding Control</h4>
+                            <ul>
+                                <li>Combat Application Tourniquet (CAT)</li>
+                                <li>Emergency trauma dressing</li>
+                                <li>Compressed gauze</li>
+                                <li>Medical tape</li>
+                            </ul>
+
+                            <h4>Airway Management</h4>
+                            <ul>
+                                <li>Nasopharyngeal airway</li>
+                                <li>Chest seal (vented)</li>
+                                <li>14-gauge needle for decompression</li>
+                            </ul>
+
+                            <h4>Tools and Supplies</h4>
+                            <ul>
+                                <li>Medical shears</li>
+                                <li>Nitrile gloves</li>
+                                <li>Permanent marker</li>
+                                <li>Emergency medications</li>
+                            </ul>
+                        </div>
+
+                        <div class="expandable-section">
+                            <button class="expand-toggle" aria-expanded="false" data-target="kit-details">
+                                <span>Advanced Kit Configurations</span>
+                                <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="m6 9 6 6 6-6"/>
+                                </svg>
+                            </button>
+                            <div class="expand-content" id="kit-details">
+                                <h4>Extended Operations Kit</h4>
+                                <ul>
+                                    <li>Additional hemostatic agents</li>
+                                    <li>Splinting materials</li>
+                                    <li>Extended medication supply</li>
+                                    <li>Environmental protection items</li>
+                                </ul>
+
+                                <h4>Team Medic Kit Additions</h4>
+                                <ul>
+                                    <li>IV fluids and administration sets</li>
+                                    <li>Advanced airway adjuncts</li>
+                                    <li>Surgical instruments</li>
+                                    <li>Monitoring equipment</li>
+                                </ul>
+
+                                <h4>Kit Maintenance</h4>
+                                <ul>
+                                    <li>Regular inventory and expiration checks</li>
+                                    <li>Environmental storage considerations</li>
+                                    <li>Training-based kit modifications</li>
+                                    <li>Documentation of kit contents and locations</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <section class="cta-section">
+                <div class="cta-content">
+                    <h2>Ready to Put Knowledge into Practice?</h2>
+                    <p>Explore our training scenarios and download practical checklists to reinforce these procedures.</p>
+                    <div class="cta-actions">
+                        <a href="training.html" class="btn btn-primary">Training Scenarios</a>
+                        <a href="gear.html" class="btn btn-secondary">View Equipment</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                            <circle cx="12" cy="12" r="2"/>
+                        </svg>
+                        <span class="brand-name">Field Medic</span>
+                    </div>
+                    <p>High-performance tactical medical and survival gear for professionals.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="gear.html">Gear Catalog</a></li>
+                        <li><a href="guides.html">Survival Guides</a></li>
+                        <li><a href="training.html">Training</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: <a href="mailto:contact@fieldmedic.com">contact@fieldmedic.com</a></p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Field Medic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
